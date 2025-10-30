@@ -1,0 +1,9 @@
+# Ignore environment variables
+.env
+.env.*
+
+# Node-related stuff
+node_modules
+dist
+.DS_Store
+.vscode
